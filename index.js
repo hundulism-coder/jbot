@@ -8,7 +8,7 @@ function createBot() {
 
   const bot = mineflayer.createBot({
     host: 'mecharena.aternos.me',
-    port:  19132,
+    port:  58204,
     username: 'Jamal_Bot',
     version: '1.20.1',
     auth: 'offline'

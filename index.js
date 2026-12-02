@@ -10,7 +10,7 @@ function createBot() {
     host: 'mecharena.aternos.me',
     port:  58204,
     username: 'Jamal_Bot',
-    version: '1.20.1',
+    version: '1.21.1',
     auth: 'offline'
   })
 
